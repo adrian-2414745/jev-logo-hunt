@@ -1,0 +1,6 @@
+- jevmodel.org/v1/systemone rejects multipart (422 "Request body must be a JSON object") -> send JSON with assets as `format` + `data_base64`
+- jevmodel.org/v1/systemone allows at most 4 images per request (422) -> keep each request to <= 4 assets
+- jevmodel.org/v1/models returns the HTML site, not JSON -> use model names from docs (jev-1.14.0; box needs >= 1.14)
+- system python has no pip/ensurepip -> install uv to ~/.local/bin and `uv venv .venv && uv pip install --python .venv/bin/python ...`
+- typesafe images: each side must be 280-1568 px, total px <= 2,458,624, else 400 'Invalid image dimensions' -> resize before sending (box fractions are scale-invariant)
+- api.typesafe.ai accepts multipart (recommended by docs); the jevmodel.org mirror does not
