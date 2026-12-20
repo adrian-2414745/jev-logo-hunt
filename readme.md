@@ -1,5 +1,5 @@
 Challenge: Find the logo in the wall image.
-Solution with Jevl
+Solution with Jev
 
 
 1. slices the images in 20 crops with an overlap
