@@ -1,0 +1,42 @@
+box request size: images: 21, image bytes 26323185, body bytes 26329512, expanded bytes 26325419 (limit 33554432 each), largest r1c03 1340528 (limit 16777216)
+noul request size: images: 21, image bytes 26323185, body bytes 26329352, expanded bytes 26325259 (limit 33554432 each), largest r1c03 1340528 (limit 16777216)
+=== box request: 20 questions ===
+jev call #1, attempt 1
+attempt 1: HTTP 200
+{"model":"jev-1.16.0","answers":{"box-r1c01":{"type":"box","box":{"top":0.57,"bottom":0.64,"left":0.04,"right":0.16},"confidence":0.4},"box-r1c02":{"type":"box","box":{"top":0.68,"bottom":0.74,"left":0.71,"right":0.89},"confidence":0.59},"box-r1c03":{"type":"box","box":{"top":0.67,"bottom":0.76,"left":0.03,"right":0.91},"confidence":0.05},"box-r1c04":{"type":"box","box":{"top":0.02,"bottom":0.1,"left":0.11,"right":0.22},"confidence":0.1},"box-r1c05":{"type":"box","box":{"top":0.32,"bottom":0.37,"left":0.48,"right":0.6},"confidence":0.34},"box-r1c06":{"type":"box","box":{"top":0.41,"bottom":0.46,"left":0.23,"right":0.36},"confidence":0.39},"box-r1c07":{"type":"box","box":{"top":0.88,"bottom":0.94,"left":0.53,"right":0.66},"confidence":0.61},"box-r1c08":{"type":"box","box":{"top":0.37,"bottom":0.44,"left":0.34,"right":0.47},"confidence":0.83},"box-r1c09":{"type":"box","box":{"top":0.25,"bottom":0.32,"left":0.79,"right":0.91},"confidence":0.3},"box-r1c10":{"type":"box","box":{"top":0.85,"bottom":0.9,"left":0.08,"right":0.21},"confidence":0.13},"box-r2c01":{"type":"box","box":{"top":0.27,"bottom":0.34,"left":0.41,"right":0.53},"confidence":0.74},"box-r2c02":{"type":"box","box":{"top":0.12,"bottom":0.19,"left":0.77,"right":0.89},"confidence":0.17},"box-r2c03":{"type":"box","box":{"top":0.11,"bottom":0.16,"left":0.09,"right":0.2},"confidence":0.32},"box-r2c04":{"type":"box","box":{"top":0.33,"bottom":0.37,"left":0.47,"right":0.58},"confidence":0.21},"box-r2c05":{"type":"box","box":{"top":0.11,"bottom":0.16,"left":0.78,"right":0.89},"confidence":0.31},"box-r2c06":{"type":"box","box":{"top":0.13,"bottom":0.21,"left":0.05,"right":0.16},"confidence":0.11},"box-r2c07":{"type":"box","box":{"top":0.02,"bottom":0.1,"left":0.57,"right":0.67},"confidence":0.09},"box-r2c08":{"type":"box","box":{"top":0.32,"bottom":0.38,"left":0.22,"right":0.33},"confidence":0.85},"box-r2c09":{"type":"box","box":{"top":0.36,"bottom":0.43,"left":0.51,"right":0.66},"confidence":0.33},"box-r2c10":{"type":"box","box":{"top":0.02,"bottom":0.1,"left":0.11,"right":0.23},"confidence":0.3}},"usage":{"input_tokens":59619,"output_tokens":424}}
+=== noul request: 20 questions ===
+jev call #2, attempt 1
+attempt 1: HTTP 200
+{"model":"jev-1.16.0","answers":{"noul-r1c01":{"type":"noul","noul":0.18},"noul-r1c02":{"type":"noul","noul":0.26},"noul-r1c03":{"type":"noul","noul":0.21},"noul-r1c04":{"type":"noul","noul":0.15},"noul-r1c05":{"type":"noul","noul":0.19},"noul-r1c06":{"type":"noul","noul":0.1},"noul-r1c07":{"type":"noul","noul":0.2},"noul-r1c08":{"type":"noul","noul":0.43},"noul-r1c09":{"type":"noul","noul":0.14},"noul-r1c10":{"type":"noul","noul":0.19},"noul-r2c01":{"type":"noul","noul":0.09},"noul-r2c02":{"type":"noul","noul":0.22},"noul-r2c03":{"type":"noul","noul":0.33},"noul-r2c04":{"type":"noul","noul":0.1},"noul-r2c05":{"type":"noul","noul":0.23},"noul-r2c06":{"type":"noul","noul":0.28},"noul-r2c07":{"type":"noul","noul":0.2},"noul-r2c08":{"type":"noul","noul":0.64},"noul-r2c09":{"type":"noul","noul":0.11},"noul-r2c10":{"type":"noul","noul":0.11}},"usage":{"input_tokens":59590,"output_tokens":444}}
+r1c01 region (0, 0, 226, 503): noul 0.18, box confidence 0.4, score 0.5800
+r1c02 region (161, 0, 386, 503): noul 0.26, box confidence 0.59, score 0.8500
+r1c03 region (321, 0, 547, 503): noul 0.21, box confidence 0.05, score 0.2600
+r1c04 region (482, 0, 707, 503): noul 0.15, box confidence 0.1, score 0.2500
+r1c05 region (642, 0, 868, 503): noul 0.19, box confidence 0.34, score 0.5300
+r1c06 region (803, 0, 1029, 503): noul 0.1, box confidence 0.39, score 0.4900
+r1c07 region (964, 0, 1189, 503): noul 0.2, box confidence 0.61, score 0.8100
+r1c08 region (1124, 0, 1350, 503): noul 0.43, box confidence 0.83, score 1.2600
+r1c09 region (1285, 0, 1510, 503): noul 0.14, box confidence 0.3, score 0.4400
+r1c10 region (1445, 0, 1671, 503): noul 0.19, box confidence 0.13, score 0.3200
+r2c01 region (0, 438, 226, 941): noul 0.09, box confidence 0.74, score 0.8300
+r2c02 region (161, 438, 386, 941): noul 0.22, box confidence 0.17, score 0.3900
+r2c03 region (321, 438, 547, 941): noul 0.33, box confidence 0.32, score 0.6500
+r2c04 region (482, 438, 707, 941): noul 0.1, box confidence 0.21, score 0.3100
+r2c05 region (642, 438, 868, 941): noul 0.23, box confidence 0.31, score 0.5400
+r2c06 region (803, 438, 1029, 941): noul 0.28, box confidence 0.11, score 0.3900
+r2c07 region (964, 438, 1189, 941): noul 0.2, box confidence 0.09, score 0.2900
+r2c08 region (1124, 438, 1350, 941): noul 0.64, box confidence 0.85, score 1.4900
+r2c09 region (1285, 438, 1510, 941): noul 0.11, box confidence 0.33, score 0.4400
+r2c10 region (1445, 438, 1671, 941): noul 0.11, box confidence 0.3, score 0.4100
+top 2: r2c08=1.4900, r1c08=1.2600
+choice request size: images: 3, image bytes 2654338, body bytes 2655283, expanded bytes 2654556 (limit 33554432 each), largest r1c08 1323224 (limit 16777216)
+=== choice request: top 2 slices ===
+jev call #3, attempt 1
+attempt 1: HTTP 200
+{"model":"jev-1.16.0","answers":{"slice":{"type":"choice","choice":"r2c08","confidence":0.52,"probabilities":{"r2c08":0.76,"r1c08":0.24}}},"usage":{"input_tokens":6630,"output_tokens":43}}
+choice probabilities {'r2c08': 0.76, 'r1c08': 0.24} -> r2c08
+selected r2c08 noul 0.64 -> slice offset (1124, 438) size 226x503 -> wall box (1174, 599, 1199, 629)
+saved /home/blitz/ws/jev/answer.png
+total jev calls: 3
+total input tokens: 125839
+total cost: $0.005285
